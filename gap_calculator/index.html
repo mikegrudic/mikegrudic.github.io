@@ -26,12 +26,14 @@
   table.splits th { background: #2a2a2a; }
   table.splits td:first-child, table.splits th:first-child { text-align: left; }
   table.splits tr.waypoint { background: #3a3520; font-style: italic; }
+  .superseded { margin: 1em 0; padding: 0.7em 1em; background: #3a3520; border-left: 4px solid #e0b040; border-radius: 4px; }
 </style>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
 </head>
 <body>
 
 <h1>Elevation Profile Pace Calculator</h1>
+<p class="superseded"><strong>This tool has been superseded by <a href="https://github.com/mikegrudic/mikes-app">Mike's App</a></strong>, which does this pacing with your own fitted grade-adjustment curves, plus route finding and heart-rate modeling. This page stays up but is no longer updated.</p>
 <p>Upload a GPX track to see elevation, grade, and grade-adjustment factor vs. distance, assuming a constant-fatigue-rate model where the rate of work you are doing decays by a certain percentage each hour. This can help you figure out the splits for an even effort in a hike or run.
 
 Note that the grade-adjustment model (the same as used by Strava) is calibrated to highly idealized conditions (not real trails) and is simply extrapolated to any absolute grades greater than 30%.
