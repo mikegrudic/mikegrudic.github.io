@@ -4,6 +4,8 @@ description: "How you can predict every little thing your heart does on a run or
 date: 2026-12-12
 categories: [running]
 draft: false
+aliases:
+  - /posts/2026-12-03-hr-model/index.html  # the post's first address
 ---
 
 I have been playing around with a model that does an astonishingly good job of predicting every little thing my heart rate (and a few friends') does when I go for a run. This might not seem all that impressive in an age defined by our newfound ability to fit any observed output based on a set of inputs, but I'm not talking about machine learning here. This is 3 equations with a few parameters that describe an athlete's mechanics and physiology. It is simple, robust, parsimonious, interpretable, and -- up to a point -- analytic and linear. These are some properties of a model that has a chance of not being totally useless. The few parameters that drop out of it are potentially useful and meaningful numbers to keep track of. I have found several applications for the model in my own athletics.
