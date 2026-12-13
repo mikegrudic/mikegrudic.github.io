@@ -838,7 +838,7 @@ font-style: inherit;">$ s"</span>)</span></code></pre></div></div>
 <div id="fig-hr-example" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-hr-example-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="89d58bef" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="1">
+<div id="7619429b" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="1">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -1042,7 +1042,7 @@ font-style: inherit;">False</span>,</span>
 <div id="fig-hr-slow" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-hr-slow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="28a57096" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="2">
+<div id="6c2991e2" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="2">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -1060,7 +1060,7 @@ font-style: inherit;">False</span>,</span>
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hr-slow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: The run of Figure&nbsp;1, fitted with a version of the model extended by the slow dynamics introduced by Equation&nbsp;5 and Equation&nbsp;13.
+Figure&nbsp;2: The run of Figure&nbsp;1, fitted with a version of the model extended by the slow dynamics introduced by Equation&nbsp;5 and Equation&nbsp;7.
 </figcaption>
 </figure>
 </div>
@@ -1350,7 +1350,7 @@ font-style: inherit;">"upper left"</span>)</span>
 <div id="fig-gap-one-run" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-gap-one-run-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="1f028df0" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="3">
+<div id="8d0be383" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="3">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -1478,7 +1478,7 @@ font-style: inherit;">False</span>,</span>
 <div id="fig-hr-gap" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-hr-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="71bebfb6" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="4">
+<div id="841b18c9" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="4">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -1695,7 +1695,7 @@ font-style: inherit;">"upper left"</span>)</span>
 <div id="fig-gap-compare" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-gap-compare-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="f8eb00d6" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="5">
+<div id="8e799399" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="5">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -2085,7 +2085,7 @@ font-style: inherit;">"upper left"</span>)</span>
 <div id="fig-tau-hr" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-tau-hr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="5a95a28d" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="6">
+<div id="a8493fe9" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="6">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -2265,7 +2265,7 @@ font-style: inherit;">False</span>,</span>
 <div id="fig-hr-full" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-hr-full-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="08887d51" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="7">
+<div id="ad2293cb" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="7">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -2465,7 +2465,7 @@ font-style: inherit;">"upper left"</span>)</span>
 <div id="fig-road-trail" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-road-trail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="171a5461" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="8">
+<div id="aaa3b7a6" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="8">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -2989,7 +2989,7 @@ font-style: inherit;">"plain"</span>)</span>
 <div id="fig-ride" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ride-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="ccd3f774" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="9">
+<div id="cfaced8d" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="9">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -3014,8 +3014,8 @@ Figure&nbsp;9: Heart rate on a 50-minute indoor ride, and the full model fitted 
 </section>
 <section id="tldr-the-model-equations-that-worked-for-me" class="level3">
 <h3 class="anchored" data-anchor-id="tldr-the-model-equations-that-worked-for-me">tl;dr: the model equations that worked for me</h3>
-<p>Heart rate kinetics: <span id="eq-HReq"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cmathrm%7Bd%7D%5C,%5Cmathrm%7BHR%7D%7D%7B%5Cmathrm%7Bd%7Dt%7D%20=%20%5Cfrac%7B%5Cmathrm%7BHR%7D_%7B%5Crm%20eq%7D-%5Cmathrm%7BHR%7D%7D%7B%5Ctau%5Cleft(%5Crm%20HR%5Cright)%7D,%0A%5Ctag%7B12%7D"></span> where <img src="https://latex.codecogs.com/png.latex?%5Ctau%5Cleft(%5Cmathrm%7BHR%7D%5Cright)%20=%20%5Ctau_%7B145%7D%20%5Cexp%5Cleft(%5Cbeta_%5Ctau%20%5Cfrac%7B%5Cmathrm%7BHR%7D%20-%20145%5C,%5Cmathrm%7Bbpm%7D%7D%7B10%5C,%5Cmathrm%7Bbpm%7D%7D%5Cright)"> is the fast timescale over which the heart rate relaxes towards equilibrium.</p>
-<p>The equilibrium heart rate: <span id="eq-HReq2"><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathrm%7BHR%7D_%5Cmathrm%7Beq%7D%20=%20%20h%20+%20k%20E%20+%20k_%7B%5Crm%20slow%7D%20W%20+%20%5CDelta_%7B%5Crm%20t%7D,%0A%5Ctag%7B13%7D"></span> where <img src="https://latex.codecogs.com/png.latex?E"> is the effort level, <img src="https://latex.codecogs.com/png.latex?h"> is the baseline, <img src="https://latex.codecogs.com/png.latex?k"> is the prompt effort gain, <img src="https://latex.codecogs.com/png.latex?k_%7B%5Crm%20slow%7D"> is the slow gain, <img src="https://latex.codecogs.com/png.latex?%5CDelta_%7B%5Crm%20t%7D"> is the trail penality, and <span id="eq-W-solution"><img src="https://latex.codecogs.com/png.latex?%0AW%20=%20%5Cint_0%5Et%20e%5E%7B-(t-t')/%5Ctau_%7B%5Crm%20slow%7D%7D%5Cmax%5Cleft(E%5Cleft(t'%5Cright)-E_%7B%5Crm%20min%7D,0%5Cright)%5C,%5Cmathrm%7Bd%7Dt'.%0A%5Ctag%7B14%7D"></span></p>
+<p>Heart rate kinetics: <span id="eq-tldr-hr"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cmathrm%7Bd%7D%5C,%5Cmathrm%7BHR%7D%7D%7B%5Cmathrm%7Bd%7Dt%7D%20=%20%5Cfrac%7B%5Cmathrm%7BHR%7D_%7B%5Crm%20eq%7D-%5Cmathrm%7BHR%7D%7D%7B%5Ctau%5Cleft(%5Crm%20HR%5Cright)%7D,%0A%5Ctag%7B12%7D"></span> where <img src="https://latex.codecogs.com/png.latex?%5Ctau%5Cleft(%5Cmathrm%7BHR%7D%5Cright)%20=%20%5Ctau_%7B145%7D%20%5Cexp%5Cleft(%5Cbeta_%5Ctau%20%5Cfrac%7B%5Cmathrm%7BHR%7D%20-%20145%5C,%5Cmathrm%7Bbpm%7D%7D%7B10%5C,%5Cmathrm%7Bbpm%7D%7D%5Cright)"> is the fast timescale over which the heart rate relaxes towards equilibrium.</p>
+<p>The equilibrium heart rate: <span id="eq-tldr-hreq"><img src="https://latex.codecogs.com/png.latex?%0A%5Cmathrm%7BHR%7D_%5Cmathrm%7Beq%7D%20=%20%20h%20+%20k%20E%20+%20k_%7B%5Crm%20slow%7D%20W%20+%20%5CDelta_%7B%5Crm%20t%7D,%0A%5Ctag%7B13%7D"></span> where <img src="https://latex.codecogs.com/png.latex?E"> is the effort level, <img src="https://latex.codecogs.com/png.latex?h"> is the baseline, <img src="https://latex.codecogs.com/png.latex?k"> is the prompt effort gain, <img src="https://latex.codecogs.com/png.latex?k_%7B%5Crm%20slow%7D"> is the slow gain, <img src="https://latex.codecogs.com/png.latex?%5CDelta_%7B%5Crm%20t%7D"> is the trail penality, and <span id="eq-tldr-W"><img src="https://latex.codecogs.com/png.latex?%0AW%20=%20%5Cint_0%5Et%20e%5E%7B-(t-t')/%5Ctau_%7B%5Crm%20slow%7D%7D%5Cmax%5Cleft(E%5Cleft(t'%5Cright)-E_%7B%5Crm%20min%7D,0%5Cright)%5C,%5Cmathrm%7Bd%7Dt'.%0A%5Ctag%7B14%7D"></span></p>
 <p>is the accumulated slow work term. For running, <img src="https://latex.codecogs.com/png.latex?E"> is given by Equation&nbsp;4 and two different grade adjustment curves in the form of Equation&nbsp;9 for roads and trails respectively. For cycling, <img src="https://latex.codecogs.com/png.latex?E"> is given by Equation&nbsp;11.</p>
 </section>
 </section>
@@ -3405,7 +3405,7 @@ font-style: inherit;">"plain"</span>)</span>
 <div id="fig-run-ride" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-run-ride-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="3ca9893c" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="10">
+<div id="4b793d34" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="10">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -3865,7 +3865,7 @@ font-style: inherit;">"Elapsed time (h)"</span>)</span>
 <div id="fig-catskill-plan" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-catskill-plan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="45455fdb" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="11">
+<div id="b2fcab22" class="cell" data-renderings="[&quot;light&quot;,&quot;dark&quot;]" data-execution_count="11">
 <div class="cell-output cell-output-display light-content">
 <div>
 <figure class="figure">
@@ -3929,7 +3929,7 @@ In fact it scales almost proportionally to the length of time (@fig-work). Very 
 <div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
 
 <ol>
-<li id="fn1"><p>We can talk about a transfer function because the coupled system described by Eqs. Equation&nbsp;12 and Equation&nbsp;5. is linear! Precisely, it is a second-order, linear, overdamped system.↩︎</p></li>
+<li id="fn1"><p>We can talk about a transfer function because the coupled system described by Equation&nbsp;1 and Equation&nbsp;5 is linear! Precisely, it is a second-order, linear, overdamped system.↩︎</p></li>
 </ol>
 </section></div> ]]></description>
   <category>running</category>

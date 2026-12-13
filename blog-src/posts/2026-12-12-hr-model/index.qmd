@@ -82,7 +82,7 @@ The run of @fig-hr-example, fitted with a version of the model extended by the s
 
 :::
 
-Now we have the RMS error down to `{python} f"{rms_error_slow:.1f}"` bpm, and have eliminated the most obvious error in the model. Notice how the model bears out at least two different physiological timescales: $\tau$ is the timescale for the immediate response of your heart to a change in effort, about a minute and a half. $\tau_{\rm slow}$ is about 20 min, and corresponds to the timescale of the slow drift in your heart rate as you keep up the pace, which persists for a while after you slow back down. These turn out to be the only two obvious timescales I have been able to detect in the transfer function^[We can talk about a transfer function because the coupled system described by Eqs. @eq-HReq and @eq-W. is linear! Precisely, it is a second-order, linear, overdamped system.] of my data.
+Now we have the RMS error down to `{python} f"{rms_error_slow:.1f}"` bpm, and have eliminated the most obvious error in the model. Notice how the model bears out at least two different physiological timescales: $\tau$ is the timescale for the immediate response of your heart to a change in effort, about a minute and a half. $\tau_{\rm slow}$ is about 20 min, and corresponds to the timescale of the slow drift in your heart rate as you keep up the pace, which persists for a while after you slow back down. These turn out to be the only two obvious timescales I have been able to detect in the transfer function^[We can talk about a transfer function because the coupled system described by @eq-HReq and @eq-W is linear! Precisely, it is a second-order, linear, overdamped system.] of my data.
 
 Originally I guessed that there would be a minimum intensity below which no slow term is seen, i.e. 
 $$
@@ -249,17 +249,17 @@ Heart rate on a 50-minute indoor ride, and the full model fitted to this ride al
 Heart rate kinetics:
 $$
 \frac{\mathrm{d}\,\mathrm{HR}}{\mathrm{d}t} = \frac{\mathrm{HR}_{\rm eq}-\mathrm{HR}}{\tau\left(\rm HR\right)},
-$$ {#eq-HReq}
+$$ {#eq-tldr-hr}
 where $\tau\left(\mathrm{HR}\right) = \tau_{145} \exp\left(\beta_\tau \frac{\mathrm{HR} - 145\,\mathrm{bpm}}{10\,\mathrm{bpm}}\right)$ is the fast timescale over which the heart rate relaxes towards equilibrium.
 
 The equilibrium heart rate:
 $$
 \mathrm{HR}_\mathrm{eq} =  h + k E + k_{\rm slow} W + \Delta_{\rm t},
-$$ {#eq-HReq2}
+$$ {#eq-tldr-hreq}
 where $E$ is the effort level, $h$ is the baseline, $k$ is the prompt effort gain, $k_{\rm slow}$ is the slow gain, $\Delta_{\rm t}$ is the trail penality, and
 $$
 W = \int_0^t e^{-(t-t')/\tau_{\rm slow}}\max\left(E\left(t'\right)-E_{\rm min},0\right)\,\mathrm{d}t'.
-$$ {#eq-W-solution}
+$$ {#eq-tldr-W}
 
 is the accumulated slow work term. For running, $E$ is given by @eq-running-effort and two different grade adjustment curves in the form of @eq-personal-gap for roads and trails respectively. For cycling, $E$ is given by @eq-cycling-effort.
 
@@ -285,11 +285,11 @@ For trails run regularly, one could also fit a cost factor for each segment of r
 
 ### Tracking parameters over time
 
-The parameters that drop out of these fits can be interesting to keep track of over time. They tell us something about our mechanics or physiology, and which direction it's trending in. A metric for running that I think is interesting is to plug in a 10:00/mi GAP into @eq-HReq2 to get the steady heart rate at that fixed pace. Likewise, I can track changes in my uphill or downhill mechanics as manifested by the grade curve. I think these are much more concrete and interesting numbers than some notional estimate of $\rm \dot{V}O_2 \max$ or lactate threshold behind some obfuscated trust-me-bro proprietary model. In theory, one could correlate patterns in training and recovery with trends in these parameters and optimize them.
+The parameters that drop out of these fits can be interesting to keep track of over time. They tell us something about our mechanics or physiology, and which direction it's trending in. A metric for running that I think is interesting is to plug in a 10:00/mi GAP into @eq-tldr-hreq to get the steady heart rate at that fixed pace. Likewise, I can track changes in my uphill or downhill mechanics as manifested by the grade curve. I think these are much more concrete and interesting numbers than some notional estimate of $\rm \dot{V}O_2 \max$ or lactate threshold behind some obfuscated trust-me-bro proprietary model. In theory, one could correlate patterns in training and recovery with trends in these parameters and optimize them.
 
 ### Equivalent effort between sports
 
-If you have models that describe how your heart rate responds to effort in two different sports, you can then determine a heart-rate equivalent effort between them. We already discussed this in the context of TAP, but more generally you can invert @eq-HReq2 to solve for $\rm HR_{\rm eq}$ as a function of a steady-state effort level, and sweeping through a range of $\rm HR_{\rm eq}$ will give you the locus of equivalent effort levels between two sports. Here is my running-cycling relation:
+If you have models that describe how your heart rate responds to effort in two different sports, you can then determine a heart-rate equivalent effort between them. We already discussed this in the context of TAP, but more generally you can invert @eq-tldr-hreq to solve for $\rm HR_{\rm eq}$ as a function of a steady-state effort level, and sweeping through a range of $\rm HR_{\rm eq}$ will give you the locus of equivalent effort levels between two sports. Here is my running-cycling relation:
 
 ::: {#fig-run-ride}
 
