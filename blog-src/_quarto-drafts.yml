@@ -1,0 +1,3 @@
+# quarto preview --profile drafts: show drafts while writing
+website:
+  draft-mode: visible
