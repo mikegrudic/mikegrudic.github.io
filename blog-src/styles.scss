@@ -6,3 +6,7 @@ $link-color: #43B3E0;
 $navbar-bg: #282828;
 
 /*-- scss:rules --*/
+
+// light/dark renderings drop img-fluid, so wide plots scrolled sideways on phones
+.cell-output-display > div { min-width: 0; }
+.cell-output-display img { max-width: 100%; height: auto; }
