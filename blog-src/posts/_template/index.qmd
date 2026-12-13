@@ -1,0 +1,42 @@
+---
+title: "Post title"
+description: "One sentence for the listing and link previews."
+date: 2027-01-01
+categories: [running]
+draft: true  # set false to publish
+# bibliography: references.bib  # then cite as @Key2001
+# aliases:                      # old addresses to redirect here, if the folder is ever renamed
+#   - /posts/OLD-FOLDER/index.html
+---
+
+<!-- Notes (comments are not rendered):
+  - Display equations wider than about 40 characters, plus the equation number, scroll sideways on phones.
+  - Inline values: backtick, {python}, an f-string, backtick (as at the end), placed outside $...$.
+    Quarto runs inline code even inside comments like this one.
+  - Figure scripts are included, not imported, so their variables are visible in later inline values and cells.
+-->
+
+Opening paragraph.
+
+## Section
+
+A labelled equation, referred to as @eq-example:
+$$
+y = a\,e^{-x/b},
+$$ {#eq-example}
+
+where $b$ is a scale length.
+
+::: {#fig-example}
+
+```{python}
+#| code-fold: true
+#| renderings: [light, dark]
+{{< include _plot_example.py >}}
+```
+
+Caption for @fig-example: what is plotted and how it was fitted.
+
+:::
+
+The fitted scale is $b =$ `{python} f"{b_fit:.2f}"`.
