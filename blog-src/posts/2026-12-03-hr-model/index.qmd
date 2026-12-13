@@ -6,7 +6,7 @@ categories: [running]
 draft: false
 ---
 
-I have been playing around with model that does an astonishingly good job of predicting every little thing my heart rate (and a few friends') does when I go for a run. This might not seem all that impressive in an age defined by our newfound ability to fit any observed output based on a set of inputs, but I'm not talking about machine learning here. This is 3 equations with a few parameters that describe an athlete's mechanics and physiology. It is simple, robust, parsimonious, interpretable, and -- up to a point -- analytic and linear. These are some properties of a model that has a chance of not being totally useless. The few parameters that drop out of it are potentially useful and meaningful numbers to keep track of. I have found several applications for the model in my own athletics.
+I have been playing around with a model that does an astonishingly good job of predicting every little thing my heart rate (and a few friends') does when I go for a run. This might not seem all that impressive in an age defined by our newfound ability to fit any observed output based on a set of inputs, but I'm not talking about machine learning here. This is 3 equations with a few parameters that describe an athlete's mechanics and physiology. It is simple, robust, parsimonious, interpretable, and -- up to a point -- analytic and linear. These are some properties of a model that has a chance of not being totally useless. The few parameters that drop out of it are potentially useful and meaningful numbers to keep track of. I have found several applications for the model in my own athletics.
 
 In this post I will present the elements of this model piece by piece, give a sense of how well it works on real data, and discuss some applications, potential improvements, and open questions.
 
@@ -181,7 +181,7 @@ The run of @fig-hr-example, fitted with the full model: the slow component, the 
 
 :::
 
- Fitting the more broadly to a collection of my road running data gives an RMS held-out error of 2.4 bpm -- i.e. a given run in the dataset is predicted to that level of accuracy by a fit that does not include it in the fitting data. This is as opposed to the lower bar of fitting a single run _a posteriori_ with its own parameters as in this article. The model is reasonably robust and predictive, and that makes it useful in the real world.
+ Fitting the model more broadly to a collection of my road running data gives an RMS held-out error of 2.4 bpm -- i.e. a given run in the dataset is predicted to that level of accuracy by a fit that does not include it in the fitting data. This is as opposed to the lower bar of fitting a single run _a posteriori_ with its own parameters as in this article. The model is reasonably robust and predictive, and that makes it useful in the real world.
 
 
 
@@ -214,7 +214,7 @@ My road and trail grade-adjustment curves from one joint fit to 27 road and 9 tr
 
 Equipped with a simultaneous road+trail running model, I have also found it useful to introduce the concept of **terrain-adjusted pace**, or TAP. Like GAP, this is a way to normalize an effort to a flat road-running pace that would result in the same heart rate, but now we account for $\Delta_{\rm t}$ and the trail-specific grade-adjustment curve. This generally results in a faster equivalent pace than GAP alone, accounting for the extra work you are doing on the trail. For example, a recent run up and down Bull Hill had a GAP of 11:28/mile using just the grade-adjusted pace, but the TAP was 9:42/mile, which was much more consistent with the run's average heart rate.
 
-At times I have made pacing plans for a trail runs on the basis of a GAP that I have easily achieved on roads, but found it completely impossible in practice on the trail. TAP helps me reference the effort level of a train run to flat road paces more accurately, and will be the basis for my future race plans.
+At times I have made pacing plans for trail runs on the basis of a GAP that I have easily achieved on roads, but found it completely impossible in practice on the trail. TAP helps me reference the effort level of a trail run to flat road paces more accurately, and will be the basis for my future race plans.
 
 ### Cycling
 
@@ -301,13 +301,13 @@ Cycling power at $\nu_0 = 80$ rpm with the same steady-state heart rate as each 
 
 :::
 
-We see that my real-world bests lie close to the curve at 20min and 45min durations, at which I have done recent, essentially-all-out efforts in both sports. But because I probe my power curve much more systematically in cycling, and generally do more intense work, the bike PRs at shorter durations lie well above the curve. This can be useful, because e.g. if I did want to set a running PR in a shorter duration my riding data would give me a starting point. Note that at durations $\lesssim \tau_{\rm slow}$, the steady-state heart rate is never realized, and we would really want to draw equivalence between the trajectories of the rising heart rate during the interval, or the final realized or equilibirum heart rate. This is slightly more complex but also feasible, and I suspect it does a better job of relating short cycling intervals to running potential.
+We see that my real-world bests lie close to the curve at 20min and 45min durations, at which I have done recent, essentially-all-out efforts in both sports. But because I probe my power curve much more systematically in cycling, and generally do more intense work, the bike PRs at shorter durations lie well above the curve. This can be useful, because e.g. if I did want to set a running PR in a shorter duration my riding data would give me a starting point. Note that at durations $\lesssim \tau_{\rm slow}$, the steady-state heart rate is never realized, and we would really want to draw equivalence between the trajectories of the rising heart rate during the interval, or the final realized or equilibrium heart rate. This is slightly more complex but also feasible, and I suspect it does a better job of relating short cycling intervals to running potential.
 
 ### Pacing
 
-Equipped with a model for how my $\rm HR$ will behave given a pacing and grade profile, we can choose the pacing to make the heart rate do whatever we want. Metabolically, the minimum-effort pacing will be the one that maintains a constant $\rm HR$ and thus avoids unncessary spikes in intensity. This is a good starting point for planning the pacing of a run with a variable grade or surface profile: decide what effort level you want to run it at, or how long you want to take, and compute the constant-TAP pacing profile that fixes your heart rate. 
+Equipped with a model for how my $\rm HR$ will behave given a pacing and grade profile, we can choose the pacing to make the heart rate do whatever we want. Metabolically, the minimum-effort pacing will be the one that maintains a constant $\rm HR$ and thus avoids unnecessary spikes in intensity. This is a good starting point for planning the pacing of a run with a variable grade or surface profile: decide what effort level you want to run it at, or how long you want to take, and compute the constant-TAP pacing profile that fixes your heart rate. 
 
-In the real world, other considerations obviously come into play. If the route is long and has a lot of steep downhills, your quads and knees become a finite resource. Or maybe the implied descent speeds are just suicidal on the terrain. In these cases, you should probably put a limiter on something like the vertical descent speed, and speed up the climbs to compensate. And obviously, as the length of the run increases, the number of ways for the wheels comes off grows exponentially, and you should always be prepared to deviate from the pacing plan. Nonetheless, the constant-TAP-with-limiters approach is a useful starting point from which to develop your theoretically-ideal A, conservative B, and off-the-rails-chasing-cutoffs C plans. It is an especially sound approach if you have good data from running the course.
+In the real world, other considerations obviously come into play. If the route is long and has a lot of steep downhills, your quads and knees become a finite resource. Or maybe the implied descent speeds are just suicidal on the terrain. In these cases, you should probably put a limiter on something like the vertical descent speed, and speed up the climbs to compensate. And obviously, as the length of the run increases, the number of ways for the wheels to come off grows exponentially, and you should always be prepared to deviate from the pacing plan. Nonetheless, the constant-TAP-with-limiters approach is a useful starting point from which to develop your theoretically-ideal A, conservative B, and off-the-rails-chasing-cutoffs C plans. It is an especially sound approach if you have good data from running the course.
 
 Here is an example of a plan for the Catskill 100 that I suspect I could run at a conservative estimated forever-pace TAP, with limiters on the descents to save my knees, and accounting for the easier going on the road sections:
 
@@ -319,16 +319,16 @@ Here is an example of a plan for the Catskill 100 that I suspect I could run at 
 {{< include _plot_catskill_plan.py >}}
 ```
 
-A plan for the Catskill 100 with the time of an average 15:00/mile TAP, with descents held to 3000 ft/h, under a fit to my last 90 days of road runs and Catskills trail runs. Road sections are shaded. Paces are running means over 500 m. The heart-rate band is $\pm 1\sigma$ over the fit's bootstrap draws and the baseline forecast. Aid stations stops are ignored.
+A plan for the Catskill 100 with the time of an average 15:00/mile TAP, with descents held to 3000 ft/h, under a fit to my last 90 days of road runs and Catskills trail runs. Road sections are shaded. Paces are running means over 500 m. The heart-rate band is $\pm 1\sigma$ over the fit's bootstrap draws and the baseline forecast. Aid-station stops are ignored.
 
 :::
 
 ### Route optimization
-My coach generally gives me a certain surface, duration, and intensity profile for a running workout, and it's up to me to figure out where to run it. I am a person who lives life in constant pursuit of the sensation of moving up a mountain, so I tend to seek out the route that will get me the maximum possible vertical gain. I can hand a TAP model to a tool like [vertmaxxer](https://github.com/mikegrudic/vertmaxxer) and have it figure out a route that accomplishes this for the duration and intensity alotted to me.
+My coach generally gives me a certain surface, duration, and intensity profile for a running workout, and it's up to me to figure out where to run it. I am a person who lives life in constant pursuit of the sensation of moving up a mountain, so I tend to seek out the route that will get me the maximum possible vertical gain. I can hand a TAP model to a tool like [vertmaxxer](https://github.com/mikegrudic/vertmaxxer) and have it figure out a route that accomplishes this for the duration and intensity allotted to me.
 
 ## Implementations
 
-I have intentially led with the concept of the model itself, rather than any particular software, because it's 2026 so the value of software is somewhere between 0 and negative. But the ideas presented in this article are implemented in apps that are free as in free beer and freedom. A minimal command-line implementation of the heart-rate kinetics model is available [here](https://github.com/mikegrudic/hrmodel). It is also implemented in [Mike's App](https://github.com/mikegrudic/mikes-app), a GUI app that includes tools for model fitting and analytics, route analysis and planning, and workout prediction.
+I have intentionally led with the concept of the model itself, rather than any particular software, because it's 2026 so the value of software is somewhere between 0 and negative. But the ideas presented in this article are implemented in apps that are free as in free beer and freedom. A minimal command-line implementation of the heart-rate kinetics model is available [here](https://github.com/mikegrudic/hrmodel). It is also implemented in [Mike's App](https://github.com/mikegrudic/mikes-app), a GUI app that includes tools for model fitting and analytics, route analysis and planning, and workout prediction.
 
 
 
